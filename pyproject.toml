@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qiaseq-srna-dedup"
+version = "0.1.0"
+description = "Sequence-aware UMI deduplication for QIAseq small-RNA FASTQ files"
+requires-python = ">=3.10"
+dependencies = [
+    "pysam>=0.22"
+]
+
+[project.scripts]
+qiaseq-srna-dedup = "qiaseq_srna_dedup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

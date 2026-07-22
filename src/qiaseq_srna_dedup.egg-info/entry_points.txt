@@ -1,0 +1,2 @@
+[console_scripts]
+qiaseq-srna-dedup = qiaseq_srna_dedup.cli:main

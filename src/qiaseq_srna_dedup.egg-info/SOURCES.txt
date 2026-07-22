@@ -1,0 +1,9 @@
+pyproject.toml
+src/qiaseq_srna_dedup/__init__.py
+src/qiaseq_srna_dedup/cli.py
+src/qiaseq_srna_dedup.egg-info/PKG-INFO
+src/qiaseq_srna_dedup.egg-info/SOURCES.txt
+src/qiaseq_srna_dedup.egg-info/dependency_links.txt
+src/qiaseq_srna_dedup.egg-info/entry_points.txt
+src/qiaseq_srna_dedup.egg-info/requires.txt
+src/qiaseq_srna_dedup.egg-info/top_level.txt
