@@ -194,7 +194,20 @@ java -version
 ```
 
 If UMICollapse fails, verify that `--umicollapse-jar` points to the correct `umicollapse.jar` file and that the requested Java heap size fits the available memory on the machine or cluster node.
-
+## Default values
+| Flag | Default | Description |
+|------|---------|-------------|
+| `--adapter` | `AACTGTAGGCACCATCAAT` | QIAseq adapter sequence used to identify the position of the UMI. |
+| `--adapter-substitutions` | `2` | Maximum number of nucleotide substitutions permitted when searching for the adapter sequence. This allows the adapter to be detected despite sequencing errors. |
+| `--umi-length` | `12` | Length (in nucleotides) of the Unique Molecular Identifier (UMI) immediately following the adapter sequence. |
+| `--min-length` | `18` | Minimum insert length (nt) retained after trimming. Reads shorter than this are discarded. |
+| `--max-length` | `30` | Maximum insert length (nt) retained after trimming. Reads longer than this are discarded. |
+| `--spacing` | `100` | Distance (bp) between adjacent synthetic genomic coordinates in the artificial reference. This value must be greater than the maximum insert length to prevent overlaps between different synthetic loci. |
+| `--threads` | `8` | Number of CPU threads used by **samtools** for sorting and BAM processing. |
+| `--samtools-memory` | `2G` | Memory allocated to each **samtools sort** thread. Increasing this may improve sorting performance if sufficient RAM is available. |
+| `--java-heap-gb` | `28` | Maximum Java heap size (GB) allocated to **UMICollapse**. Increase this when processing very large datasets. |
+| `--java-stack` | `128M` | Java thread stack size. Larger values can help avoid stack overflow errors during UMICollapse processing. |
+| `--keep-intermediates` | `False` (disabled) | If specified, intermediate synthetic BAM files are retained instead of being deleted after the pipeline completes. |
 ## License
 
 Add your preferred license here.
